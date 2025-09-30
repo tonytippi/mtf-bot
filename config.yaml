@@ -1,0 +1,22 @@
+symbols: ["BTCUSDT", "ETHUSDT", "APTUSDT"]
+poll_seconds: 300
+rsi:
+  long_min: 35
+  long_max: 45
+  short_min: 55
+  short_max: 65
+adx:
+  trend_min: 25
+  range_max: 20
+near_pct: 0.002
+volume:
+  z1h_min: 1.0
+  z4h_min: 0.0
+atr:
+  period_1h: 14
+  sl_mult: 1.5
+  tp_mult: 3.0
+chandelier:
+  n: 22
+  k: 3.0
+trail_mode: both
